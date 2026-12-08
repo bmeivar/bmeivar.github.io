@@ -128,6 +128,7 @@ section { display: grid; gap: 20px; min-width: 0; }
   font-family: var(--font-mono); font-size: 12.5px; font-weight: 500; letter-spacing: 0.02em;
   color: var(--ink); background: var(--chip); border-radius: 4px; padding: 3px 8px; width: fit-content; white-space: nowrap;
 }
+.venue b.wrap { white-space: normal; width: min-content; }
 .venue b.accepted { background: var(--accent-soft); color: var(--accent); }
 .venue i.q1 {
   font-style: normal; font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: 0.04em;
@@ -335,7 +336,7 @@ footer { font-size: 13px; color: var(--ink-3); }
       <ol class="pubs">
 
         <li class="pub">
-          <div class="venue"><b>Nature Sci. Rep.</b><span>2026</span><i class="q1" title="Q1 journal (SCImago)">Q1</i></div>
+          <div class="venue"><b class="wrap">Scientific Reports</b><span>2026</span><i class="q1" title="Q1 journal (SCImago)">Q1</i></div>
           <div class="pub-body">
             <h4><span class="nw">Measurement-aware</span> learning for reliable <span class="nw">grain-boundary</span> analysis in quantitative metallography</h4>
             <p class="authors"><strong>Boaz Meivar</strong>, Inbal Cohen, Matan Rusanovsky, Francis Quintal Lauzon, Julien Robitaille, Ofer Be'eri, Shai Avidan, Gal Oren</p>
