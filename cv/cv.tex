@@ -1,5 +1,5 @@
 \documentclass[10pt]{article}
-\usepackage[letterpaper,margin=0.7in,top=0.6in,bottom=0.6in]{geometry}
+\usepackage[letterpaper,margin=0.7in,top=0.6in,bottom=0.7in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{charter}
@@ -11,17 +11,28 @@
 \usepackage{tabularx}
 \usepackage{etoolbox}
 \usepackage{needspace}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
 \usepackage[hidelinks]{hyperref}
 
 \definecolor{accent}{HTML}{0F6A73}
 \definecolor{ink3}{HTML}{6B7177}
 \hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
-\pagestyle{empty}
 \setlength{\parindent}{0pt}
 \linespread{1.06}
+% no hyphenation across lines; let microtype and a little stretch absorb the spacing
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\emergencystretch=3em
 
-\titleformat{\section}{\sffamily\bfseries\small\color{accent}}{}{0pt}{\MakeUppercase}[\vspace{-6pt}{\color{accent!35}\rule{\linewidth}{0.5pt}}]
-\titlespacing*{\section}{0pt}{12pt}{6pt}
+% name and page number in the footer from page 2 on
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[C]{\sffamily\footnotesize\color{ink3}Boaz Meivar \textperiodcentered\ page \thepage\ of \pageref{LastPage}}
+
+\titleformat{\section}{\sffamily\bfseries\normalsize\color{accent}}{}{0pt}{\MakeUppercase}[\vspace{-6pt}{\color{accent!35}\rule{\linewidth}{0.5pt}}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
 
 % \entry{when}{title}{where}{description}
 \newcommand{\entry}[4]{%
@@ -35,79 +46,101 @@
   \noindent\begin{tabularx}{\linewidth}{@{}p{0.95in}X@{}}
   \raggedright{\sffamily\small\bfseries #1}\ifblank{#2}{}{\newline{\sffamily\footnotesize\color{ink3}#2}}
   & \textbf{#3}\newline{\small #4}\newline{\small #5}\ifblank{#6}{}{\newline{\footnotesize #6}}
-  \end{tabularx}\par\vspace{6pt}}
+  \end{tabularx}\par\vspace{4pt}}
+% \skill{label}{items}
+\newcommand{\skill}[2]{%
+  \noindent\begin{tabularx}{\linewidth}{@{}p{1.1in}X@{}}
+  {\leavevmode\sffamily\small\bfseries #1} & {\small #2}
+  \end{tabularx}\par\vspace{1pt}}
+\newcommand{\group}[1]{\vspace{2pt}{\sffamily\small\bfseries #1}\par\vspace{4pt}}
 \newcommand{\bul}[1]{\par\hangindent=1em\hangafter=1\noindent\makebox[1em][l]{\textbullet}#1}
-\newcommand{\me}{\underline{Boaz Meivar}}
-\newcommand{\qone}{{\color{accent}\textbf{Q1}}}
+\newcommand{\me}{\textbf{Boaz Meivar}}
 
 \begin{document}
+\thispagestyle{empty}
 
-{\sffamily\bfseries\LARGE Boaz Meivar}\par\vspace{3pt}
-{\small PhD candidate, computer vision, Tel Aviv University \textperiodcentered\ advised by Prof.\ Shai Avidan \textperiodcentered\ Tel Aviv, Israel}\par\vspace{2pt}
+{\sffamily\bfseries\huge Boaz Meivar}\par\vspace{4pt}
+{\sffamily\large\color{accent}AI Research Scientist \textbar\ Computer Vision \& Vision-Language Models}\par\vspace{2pt}
+{\small PhD Candidate, Tel Aviv University \textbar\ Deep Learning Algorithm Researcher \textperiodcentered\ Tel Aviv, Israel}\par\vspace{3pt}
 {\small\href{mailto:bmeivar@gmail.com}{bmeivar@gmail.com} \quad
 \href{https://bmeivar.github.io}{bmeivar.github.io} \quad
 \href{https://github.com/bmeivar}{github.com/bmeivar} \quad
 \href{https://www.linkedin.com/in/boaz-meivar}{linkedin.com/in/boaz-meivar} \quad
 \href{https://www.semanticscholar.org/author/2148726410}{Semantic Scholar}}
 
-\section{Research}
-I'm an AI researcher and a PhD candidate at Tel Aviv University. I've worked on object retrieval, object detection, segmentation, change detection, 3D reconstruction, foundation models, VLMs, highly efficient evaluation, and real-world engineering problems. My image retrieval research became a cornerstone product (patent pending). I specialize in extreme cases and long-tail problems, where academic benchmarks rarely venture. I diagnose failure modes first, so the effort goes where it matters.
+\section{Professional Summary}
+AI researcher and PhD candidate specializing in computer vision, large-scale visual retrieval, foundation models, and vision-language models. Combines academic research with extensive industrial engineering experience, delivering state-of-the-art research results and translating original research into real-world products.
 
-\vspace{4pt}{\sffamily\small\bfseries Highlights}
+\vspace{3pt}
+Research focuses on model failure modes, long-tail generalization, scalable evaluation, and counterfactual analysis. First-named inventor on a pending patent, with publications and accepted papers at AAAI, WACV, and peer-reviewed scientific journals.
+
+\vspace{4pt}
+{\small\textbf{Publications:} AAAI 2027, WACV 2027 (accepted) \textperiodcentered\ WACV 2026 \textperiodcentered\ Scientific Reports \textperiodcentered\ Annals BME \textperiodcentered\ AIAA J.}
+
+\section{Selected Research \& Industry Achievements}
 \begin{itemize}[leftmargin=1.2em,itemsep=1pt,topsep=2pt]
-\item \textbf{State of the art on ILIAS-100M} instance retrieval (42.0 mAP@1000), training-free and without re-indexing the gallery.
-\item \textbf{Web-scale retrieval evaluation with 20$\times$ less indexing}, accurate to about 0.01 mAP.
-\item \textbf{Single-example object retrieval across thousands of km\textsuperscript{2} of geospatial imagery} (industry): conceived the research and built a minimum viable product from scratch, now a cornerstone company product; patent pending.
-\item \textbf{Ill-posed tasks as a new lens on vision-language models:} when no single cue determines the answer, counterfactuals reveal which evidence a model actually uses.
+\item \textbf{State-of-the-art instance retrieval:} Achieved 42.0 mAP@1000 on ILIAS-100M without additional training or gallery re-indexing.
+\item \textbf{Scalable evaluation:} Developed a web-scale retrieval evaluation methodology requiring 20$\times$ less indexing, achieving a mean absolute error of 0.005 mAP.
+\item \textbf{Research-to-product innovation:} Conceived and developed a single-example object retrieval system for large-scale geospatial imagery, subsequently adopted as a core company product. First-named inventor on a pending patent.
+\item \textbf{Vision-language model interpretability:} Developed a counterfactual evaluation framework to investigate evidence utilization across 12 VLMs ranging from 3B to 397B parameters.
 \end{itemize}
 
+\section{Technical Expertise}
+\skill{Research}{Computer vision, deep learning, foundation models, vision-language models, model interpretability, counterfactual evaluation}
+\skill{Computer vision}{Instance retrieval, object detection, segmentation, change detection, 3D reconstruction}
+\skill{Methods}{Large-scale evaluation, representation learning, extreme value theory, genetic optimization}
+\skill{Software}{Python, PyTorch, NumPy, Hugging Face, timm, PEFT/LoRA, FAISS, MATLAB}
+\skill{Models}{DINOv2/v3, SigLIP 2, SAM-2, OWLv2}
+
+\section{Experience}
+\entry{2022--Present}{Deep Learning Algorithm Researcher}{computer vision stealth startup}{\bul{Originated and conducted independent computer vision research on single-example object retrieval in geospatial imagery, translating a novel research concept into a core company product.}\bul{Owned the research and prototype development lifecycle, from problem formulation to minimum viable product.}\bul{First-named inventor on a pending patent resulting from original industrial research.}\bul{Conducted applied research in object detection, segmentation, change detection, foundation models, and vision-language models for geospatial data.}}
+\entry{2020--2022}{Computer Vision Algorithm Developer}{aerospace industry}{Maintained and optimized a dim-target detection algorithm, wrote simulations in MATLAB, and ran operational analyses to improve its performance.}
+\entry{2014--2020}{Dynamics and Loads Engineer}{aerospace industry}{Numerical multi-body dynamics simulation, with data-driven model calibration using genetic optimization.}
+
+\clearpage
 \section{Education}
-\entry{2024--now}{PhD, Electrical Engineering}{Tel Aviv University}{Research: AI and computer vision \textperiodcentered\ advisor: Prof.\ Shai Avidan \textperiodcentered\ expected 2028}
+\entry{2024--Present}{PhD, Electrical Engineering}{Tel Aviv University}{Research: AI and computer vision \textperiodcentered\ advisor: Prof.\ Shai Avidan \textperiodcentered\ expected 2028}
 \entry{2020--2022}{MSc, Aerospace Engineering}{Technion -- Israel Institute of Technology}{Advisor: Prof.\ Moti Karpel \textperiodcentered\ thesis: data-driven aeroelastic flutter precursor}
 \entry{2008--2013}{BSc, Aerospace Engineering}{Technion -- Israel Institute of Technology}{Dean's List}
 
-\section{Experience}
-\entry{2022--now}{Deep Learning Algorithm Researcher}{computer vision stealth startup}{\bul{Conceived and carried out the research on single-example object retrieval in geospatial imagery, and built a minimum viable product from scratch.}\bul{The system retrieves arbitrary objects across thousands of km\textsuperscript{2} of imagery per search, from as little as one example, and is now a cornerstone product of the company.}\bul{Patent pending, first-named inventor.}\bul{Also worked on object detection, segmentation, change detection, foundation models and VLMs for geospatial data.}}
-\entry{2020--2022}{Computer Vision Algorithm Developer}{aerospace industry}{Maintained and optimized a dim-target detection algorithm, wrote simulations in MATLAB, and ran operational analyses to improve its performance.}
-\entry{2014--2020}{Dynamics and Loads Engineer}{aerospace industry}{Multi-body dynamics simulations, calibrated with genetic optimization algorithms.}
-
-\needspace{12\baselineskip}
 \section{Publications}
 {\small\color{ink3}* equal contribution}\par\vspace{4pt}
-{\sffamily\small\bfseries Computer vision and artificial intelligence}\par\vspace{4pt}
+\group{Computer vision and artificial intelligence}
 \pub{AAAI 2027}{accepted}{Faithful Web-Scale Instance Retrieval Evaluation without Web-Scale Indexing}
 {\me, Shai Avidan}
-{From a 5\% sample, a tail-aware (EVT) estimate lands within about 0.01 of full-scale mAP (MAE 0.005) across five backbones, validated at 100M images on ILIAS and INSTRE and on the full 759k-distractor GLDv2 pool.}
+{Predicts 100M-scale mAP from a 5\% sample (mean absolute error 0.005) with 20$\times$ less indexing.}
 {\href{https://arxiv.org/abs/2610.17986}{arXiv:2610.17986}}
 \pub{WACV 2027}{accepted}{Object-Only Is Not Context-Free: A Counterfactual Diagnostic for Context Removal in Object Retrieval}
 {\me, Shai Avidan}
-{KAP, the Keyhole Aperture Probe, measures how much an object's embedding depends on its surroundings, by revealing more of the scene around the object while the object region used for pooling stays fixed.}
-{\href{https://arxiv.org/abs/2611.01962}{arXiv:2611.01962}}
+{Measures how much an object's embedding depends on its surroundings; an adapter reduces it.}
+{\href{https://arxiv.org/abs/2611.01962}{arXiv:2611.01962} \textperiodcentered\ \href{https://github.com/bmeivar/kap}{code}}
 \pub{WACV 2026}{}{Decoupling Shape and Texture in SAM-2 via Controlled Texture Replacement}
 {Inbal Cohen*, \me*, Peihan Tu, Shai Avidan, Gal Oren}
-{Fine-tuning with incrementally stronger texture replacement gives TextureSAM, which segments better where texture defines the boundary.}
+{Incrementally stronger texture replacement shifts SAM-2 from shape toward texture cues.}
 {\href{https://doi.org/10.1109/WACV61042.2026.00397}{paper} \textperiodcentered\ \href{https://arxiv.org/abs/2505.16540}{arXiv:2505.16540} \textperiodcentered\ \href{https://github.com/Scientific-Computing-Lab/TextureSAM}{code}}
+
+\group{Under review}
 \pub{arXiv 2026}{under review}{Beyond Resolution: Object-to-Image Ratio Mismatch in Instance Retrieval}
 {\me, Ofir Kedem, Amit Edenzon, Gal Chechik, Shai Avidan}
-{Object-to-image ratio mismatch, not resolution, explains over 80\% of cross-distance retrieval loss for 9 of 12 backbones. Query-side scale augmentation reaches 29.2 mAP@1000 on ILIAS-100M, and adding an OWLv2 crop reranker gives a state-of-the-art 42.0, all training-free and without re-indexing the gallery.}
+{Object-to-image ratio, not resolution, drives cross-distance loss; SOTA 42.0 mAP@1000 on ILIAS-100M.}
 {\href{https://arxiv.org/abs/2610.11489}{arXiv:2610.11489}}
 \pub{arXiv 2026}{under review}{Ill-Posed by Design: Probing Evidence Use in VLMs}
 {\me, Shaked Perek, Shani Shvartzman, Eli Schwartz, Shai Avidan}
-{Monocular metric object size is ill-posed, so counterfactuals separate unused evidence from redundant evidence. Across 12 open VLMs (3B to 397B) and six evidence channels, object identity is the strongest cue and global scene geometry is largely unused.}
+{Counterfactuals over 12 VLMs (3B to 397B): object identity dominates; scene geometry is largely unused.}
 {\href{https://arxiv.org/abs/2606.24335}{arXiv:2606.24335} \textperiodcentered\ \href{https://github.com/bmeivar/MetricVQA}{code}}
 
-\vspace{2pt}{\sffamily\small\bfseries Artificial intelligence for science and engineering}\par\vspace{4pt}
-\pub{Scientific Reports 2026}{\qone}{Measurement-aware learning for reliable grain-boundary analysis in quantitative metallography}
+\group{Artificial intelligence for science and engineering}
+\pub{Scientific Reports 2026}{}{Measurement-aware learning for reliable grain-boundary analysis in quantitative metallography}
 {\me, Inbal Cohen, Matan Rusanovsky, Francis Quintal Lauzon, Julien Robitaille, Ofer Be'eri, Shai Avidan, Gal Oren}
-{Removing global context sharply degrades detection of weak grain boundaries; MLOGRAPHY++ is validated on the grain-size measurement itself, not only on pixel accuracy.}
+{Removing global context sharply degrades weak grain-boundary detection.}
 {\href{https://doi.org/10.1038/s41598-026-58714-5}{doi:10.1038/s41598-026-58714-5}}
 \pub{Annals BME 2026}{}{Simultaneous 3D Quantification of Fluid--Structure Interaction in a Patient-Averaged Left Ventricle: A Lagrangian Experimental Framework}
 {Omer Hadar*, \me*, Shai Avidan, Alex Liberzon}
-{SAM-2 segmentation with 3D particle tracking gives co-registered, time-resolved 3D wall motion and intraventricular flow in a compliant heart model.}
+{SAM-2 and 3D particle tracking give co-registered 3D wall motion and flow in a compliant heart model.}
 {\href{https://doi.org/10.1007/s10439-026-04293-5}{doi:10.1007/s10439-026-04293-5}}
-\pub{AIAA J.\ 2025}{\qone}{Data-Driven Approach to the Development of an Aeroelastic Flutter Precursor}
+\pub{AIAA J.\ 2025}{}{Data-Driven Approach to the Development of an Aeroelastic Flutter Precursor}
 {\me, Moti Karpel}
-{A flutter early-warning system built end to end with essentially no prior knowledge of the aircraft; thresholds set on a wind-tunnel wing carried over to a flight test, warning up to 6\,s before critical flutter onset.}
+{Data-driven flutter early warning; wind-tunnel thresholds carried over to flight test, up to 6\,s ahead.}
 {\href{https://doi.org/10.2514/1.J064327}{doi:10.2514/1.J064327} \textperiodcentered\ \href{https://github.com/bmeivar/flutter}{code}}
 
 \end{document}

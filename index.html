@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Boaz Meivar · Computer Vision PhD Candidate, Tel Aviv University</title>
+<title>Boaz Meivar · AI Research Scientist, Computer Vision</title>
 <link rel="canonical" href="https://bmeivar.github.io/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Boaz Meivar", "url": "https://bmeivar.github.io/", "image": "https://bmeivar.github.io/assets/headshot.webp", "email": "mailto:bmeivar@gmail.com", "jobTitle": "PhD candidate, computer vision", "affiliation": {"@type": "CollegeOrUniversity", "name": "Tel Aviv University"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Technion – Israel Institute of Technology"}], "knowsAbout": ["computer vision", "instance retrieval", "vision-language models", "representation learning"], "sameAs": ["https://github.com/bmeivar", "https://www.linkedin.com/in/boaz-meivar", "https://www.semanticscholar.org/author/2148726410"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Boaz Meivar", "url": "https://bmeivar.github.io/", "image": "https://bmeivar.github.io/assets/headshot.webp", "email": "mailto:bmeivar@gmail.com", "jobTitle": "AI Research Scientist", "affiliation": {"@type": "CollegeOrUniversity", "name": "Tel Aviv University"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "Technion – Israel Institute of Technology"}], "knowsAbout": ["computer vision", "instance retrieval", "foundation models", "vision-language models", "representation learning", "scalable evaluation"], "sameAs": ["https://github.com/bmeivar", "https://www.linkedin.com/in/boaz-meivar", "https://www.semanticscholar.org/author/2148726410"]}</script>
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Boaz Meivar · Computer Vision PhD Candidate, Tel Aviv University">
-<meta property="og:description" content="Robustness of visual representations to object scale and context; retrieval evaluation at 100M scale; evidence use in vision-language models.">
+<meta property="og:title" content="Boaz Meivar · AI Research Scientist, Computer Vision">
+<meta property="og:description" content="AI research scientist: computer vision, large-scale visual retrieval, foundation models and vision-language models. Model failure modes, long-tail generalization and scalable evaluation.">
 <meta property="og:url" content="https://bmeivar.github.io/">
 <meta property="og:image" content="https://bmeivar.github.io/assets/share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%230f6a73'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='white' text-anchor='middle'%3EBM%3C/text%3E%3C/svg%3E">
-<meta name="description" content="Boaz Meivar: PhD candidate in computer vision at Tel Aviv University and Deep Learning Researcher at a computer vision startup. Robustness of visual representations to object scale and context; retrieval evaluation; evidence use in vision-language models.">
+<meta name="description" content="Boaz Meivar: AI research scientist specializing in computer vision, large-scale visual retrieval, foundation models and vision-language models. PhD candidate at Tel Aviv University and Deep Learning Algorithm Researcher.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -107,6 +107,10 @@ section { display: grid; gap: 20px; min-width: 0; }
 .lede { font-size: 21px; line-height: 1.5; font-weight: 500; letter-spacing: -0.005em; max-width: 34em; margin: 0; }
 .lede em { font-style: normal; color: var(--accent); }
 .prose { color: var(--ink-2); max-width: 40em; margin: 0; }
+.lede + .lede { margin-top: -8px; }
+.credentials { font-size: 14.5px; color: var(--ink-2); margin: 0; max-width: 44em; }
+.credentials b { color: var(--ink); font-weight: 600; }
+.timeline .what.plain { color: var(--ink-2); font-size: 15px; }
 
 .pub { scroll-margin-top: 24px; }
 
@@ -130,10 +134,6 @@ section { display: grid; gap: 20px; min-width: 0; }
 }
 .venue b.wrap { white-space: normal; width: min-content; }
 .venue b.accepted { background: var(--accent-soft); color: var(--accent); }
-.venue i.q1 {
-  font-style: normal; font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: 0.04em;
-  color: var(--accent); border: 1px solid var(--accent); border-radius: 4px; padding: 1px 6px; width: fit-content;
-}
 .venue span { font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 .pub-body { display: grid; gap: 6px; min-width: 0; }
 .pub h4 { font-family: var(--font-display); text-wrap: balance; margin: 0; font-size: 17.5px; font-weight: 600; line-height: 1.35; }
@@ -190,7 +190,7 @@ footer { font-size: 13px; color: var(--ink-3); }
     <img class="headshot" src="assets/headshot.webp" width="120" height="120" alt="Boaz Meivar">
     <div>
       <h1>Boaz Meivar</h1>
-      <p class="role">PhD candidate, computer vision<br>Deep Learning Researcher, computer vision startup<br>Tel Aviv University · advised by <span class="nw">Prof. Shai Avidan</span><br>Tel Aviv, Israel</p>
+      <p class="role"><b>AI Research Scientist</b><br>Computer Vision &amp; Vision-Language Models<br>PhD candidate, Tel Aviv University<br>Deep Learning Algorithm Researcher<br>Tel Aviv, Israel</p>
     </div>
     <a class="contact" href="mailto:bmeivar@gmail.com">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
@@ -206,15 +206,52 @@ footer { font-size: 13px; color: var(--ink-3); }
 
   <main>
     <section aria-labelledby="about">
-      <h2 class="eyebrow" id="about">Research</h2>
-      <p class="lede">I&rsquo;m an AI researcher and a PhD candidate at Tel Aviv University. I&rsquo;ve worked on object retrieval, object detection, segmentation, change detection, 3D reconstruction, foundation models, VLMs, highly efficient evaluation, and real-world engineering problems. My image retrieval research became a cornerstone product (patent pending). I specialize in extreme cases and long-tail problems, where academic benchmarks rarely venture. I diagnose failure modes first, so the effort goes where it matters.</p>
-      <h3 class="group-label">Highlights</h3>
+      <h2 class="eyebrow" id="about">Professional summary</h2>
+      <p class="lede">AI researcher and PhD candidate specializing in computer vision, large-scale visual retrieval, foundation models, and vision-language models. Combines academic research with extensive industrial engineering experience, delivering state-of-the-art research results and translating original research into real-world products.</p>
+      <p class="lede">Research focuses on model failure modes, long-tail generalization, scalable evaluation, and counterfactual analysis. First-named inventor on a pending patent, with publications and accepted papers at AAAI, WACV, and peer-reviewed scientific journals.</p>
+      <p class="credentials"><b>Publications:</b> AAAI 2027, WACV 2027 (accepted) · WACV 2026 · Scientific Reports · Annals of Biomedical Engineering · AIAA Journal</p>
+      <h3 class="group-label">Selected research &amp; industry achievements</h3>
       <ul class="highlights">
-        <li><a href="#p-o2i"><b>State of the art on ILIAS-100M</b></a> instance retrieval (42.0 mAP@1000), training-free and without re-indexing the gallery.</li>
-        <li><a href="#p-webscale"><b>Web-scale retrieval evaluation with 20&times; less indexing</b></a>, accurate to about 0.01 mAP.</li>
-        <li><a href="#exp-startup"><b>Single-example object retrieval across thousands of km&sup2; of geospatial imagery</b></a> (industry): conceived the research and built a minimum viable product from scratch, now a cornerstone company product; patent pending.</li>
-        <li><a href="#p-metricvqa"><b>Ill-posed tasks as a new lens on vision-language models:</b></a> when no single cue determines the answer, counterfactuals reveal which evidence a model actually uses.</li>
+        <li><a href="#p-o2i"><b>State-of-the-art instance retrieval:</b></a> Achieved 42.0 mAP@1000 on ILIAS-100M without additional training or gallery re-indexing.</li>
+        <li><a href="#p-webscale"><b>Scalable evaluation:</b></a> Developed a web-scale retrieval evaluation methodology requiring 20&times; less indexing, achieving a mean absolute error of 0.005 mAP.</li>
+        <li><a href="#exp-startup"><b>Research-to-product innovation:</b></a> Conceived and developed a single-example object retrieval system for large-scale geospatial imagery, subsequently adopted as a core company product. First-named inventor on a pending patent.</li>
+        <li><a href="#p-metricvqa"><b>Vision-language model interpretability:</b></a> Developed a counterfactual evaluation framework to investigate evidence utilization across 12 VLMs ranging from 3B to 397B parameters.</li>
       </ul>
+    </section>
+
+    <section aria-labelledby="expertise">
+      <h2 class="eyebrow" id="expertise">Technical expertise</h2>
+      <ol class="timeline">
+        <li><span class="when">Research</span><span class="what plain">Computer vision, deep learning, foundation models, vision-language models, model interpretability, counterfactual evaluation</span></li>
+        <li><span class="when">Computer vision</span><span class="what plain">Instance retrieval, object detection, segmentation, change detection, 3D reconstruction</span></li>
+        <li><span class="when">Methods</span><span class="what plain">Large-scale evaluation, representation learning, extreme value theory, genetic optimization</span></li>
+        <li><span class="when">Software</span><span class="what plain">Python, PyTorch, NumPy, Hugging Face, timm, PEFT/LoRA, FAISS, MATLAB</span></li>
+        <li><span class="when">Models</span><span class="what plain">DINOv2/v3, SigLIP 2, SAM-2, OWLv2</span></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="experience">
+      <h2 class="eyebrow" id="experience">Experience</h2>
+      <ol class="timeline">
+        <li id="exp-startup"><span class="when">2022&ndash;Present</span><span class="what"><b>Deep Learning Algorithm Researcher</b> · computer vision stealth startup
+        <ul class="bullets">
+          <li>Originated and conducted independent computer vision research on single-example object retrieval in geospatial imagery, translating a novel research concept into a core company product.</li>
+          <li>Owned the research and prototype development lifecycle, from problem formulation to minimum viable product.</li>
+          <li>First-named inventor on a pending patent resulting from original industrial research.</li>
+          <li>Conducted applied research in object detection, segmentation, change detection, foundation models, and vision-language models for geospatial data.</li>
+        </ul></span></li>
+        <li><span class="when">2020&ndash;2022</span><span class="what"><b>Computer Vision Algorithm Developer</b> · aerospace industry<span>Maintained and optimized a dim-target detection algorithm, wrote simulations in MATLAB, and ran operational analyses to improve its performance.</span></span></li>
+        <li><span class="when">2014&ndash;2020</span><span class="what"><b>Dynamics and Loads Engineer</b> · aerospace industry<span>Numerical multi-body dynamics simulation, with data-driven model calibration using genetic optimization.</span></span></li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 class="eyebrow" id="education">Education</h2>
+      <ol class="timeline">
+        <li><span class="when">2024&ndash;Present</span><span class="what"><b>PhD, Electrical Engineering</b> (expected 2028)<span>Tel Aviv University · research: AI and computer vision · advisor: Prof. Shai Avidan</span></span></li>
+        <li><span class="when">2020&ndash;2022</span><span class="what"><b>MSc, Aerospace Engineering</b><span>Technion &ndash; Israel Institute of Technology · advisor: Prof. Moti Karpel · thesis: data-driven aeroelastic flutter precursor</span></span></li>
+        <li><span class="when">2008&ndash;2013</span><span class="what"><b>BSc, Aerospace Engineering</b><span>Technion &ndash; Israel Institute of Technology · Dean's List</span></span></li>
+      </ol>
     </section>
 
     <section aria-labelledby="papers">
@@ -286,6 +323,11 @@ footer { font-size: 13px; color: var(--ink-3); }
           </div>
         </li>
 
+      </ol>
+
+      <h3 class="group-label">Under review</h3>
+      <ol class="pubs">
+
         <li class="pub" id="p-o2i">
           <div class="venue"><b>arXiv</b><span>Oct 2026</span><span>under review</span></div>
           <div class="pub-body">
@@ -336,7 +378,7 @@ footer { font-size: 13px; color: var(--ink-3); }
       <ol class="pubs">
 
         <li class="pub">
-          <div class="venue"><b class="wrap">Scientific Reports</b><span>2026</span><i class="q1" title="Q1 journal (SCImago)">Q1</i></div>
+          <div class="venue"><b class="wrap">Scientific Reports</b><span>2026</span></div>
           <div class="pub-body">
             <h4><span class="nw">Measurement-aware</span> learning for reliable <span class="nw">grain-boundary</span> analysis in quantitative metallography</h4>
             <p class="authors"><strong>Boaz Meivar</strong>, Inbal Cohen, Matan Rusanovsky, Francis Quintal Lauzon, Julien Robitaille, Ofer Be'eri, Shai Avidan, Gal Oren</p>
@@ -386,7 +428,7 @@ footer { font-size: 13px; color: var(--ink-3); }
         </li>
 
         <li class="pub">
-          <div class="venue"><b>AIAA Journal</b><span>2025</span><i class="q1" title="Q1 journal (SCImago)">Q1</i></div>
+          <div class="venue"><b>AIAA Journal</b><span>2025</span></div>
           <div class="pub-body">
             <h4><span class="nw">Data-Driven</span> Approach to the Development of an Aeroelastic Flutter Precursor</h4>
             <p class="authors"><strong>Boaz Meivar</strong>, Moti Karpel</p>
@@ -413,30 +455,6 @@ footer { font-size: 13px; color: var(--ink-3); }
             <figcaption>The arCod metric on a streamed synthetic signal: the alarm fires before flutter onset as modal damping drops toward zero.</figcaption>
           </figure>
         </li>
-      </ol>
-    </section>
-
-    <section aria-labelledby="experience">
-      <h2 class="eyebrow" id="experience">Experience</h2>
-      <ol class="timeline">
-        <li id="exp-startup"><span class="when">2022&ndash;now</span><span class="what"><b>Deep Learning Algorithm Researcher</b> · computer vision stealth startup
-        <ul class="bullets">
-          <li>Conceived and carried out the research on single-example object retrieval in geospatial imagery, and built a minimum viable product from scratch.</li>
-          <li>The system retrieves arbitrary objects across thousands of km&sup2; of imagery per search, from as little as one example, and is now a cornerstone product of the company.</li>
-          <li>Patent pending, first-named inventor.</li>
-          <li>Also worked on object detection, segmentation, change detection, foundation models and VLMs for geospatial data.</li>
-        </ul></span></li>
-        <li><span class="when">2020&ndash;2022</span><span class="what"><b>Computer Vision Algorithm Developer</b> · aerospace industry<span>Maintained and optimized a dim-target detection algorithm, wrote simulations in MATLAB, and ran operational analyses to improve its performance.</span></span></li>
-        <li><span class="when">2014&ndash;2020</span><span class="what"><b>Dynamics and Loads Engineer</b> · aerospace industry<span>Multi-body dynamics simulations, calibrated with genetic optimization algorithms.</span></span></li>
-      </ol>
-    </section>
-
-    <section aria-labelledby="education">
-      <h2 class="eyebrow" id="education">Education</h2>
-      <ol class="timeline">
-        <li><span class="when">2024&ndash;now</span><span class="what"><b>PhD, Electrical Engineering</b> (expected 2028)<span>Tel Aviv University · research: AI and computer vision · advisor: Prof. Shai Avidan</span></span></li>
-        <li><span class="when">2020&ndash;2022</span><span class="what"><b>MSc, Aerospace Engineering</b><span>Technion &ndash; Israel Institute of Technology · advisor: Prof. Moti Karpel · thesis: data-driven aeroelastic flutter precursor</span></span></li>
-        <li><span class="when">2008&ndash;2013</span><span class="what"><b>BSc, Aerospace Engineering</b><span>Technion &ndash; Israel Institute of Technology · Dean's List</span></span></li>
       </ol>
     </section>
 
