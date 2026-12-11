@@ -205,27 +205,32 @@ footer { font-size: 13px; color: var(--ink-3); }
   <main>
     <section aria-labelledby="about">
       <h2 class="eyebrow" id="about">Professional summary</h2>
-      <p class="lede">AI researcher with 12+ years of engineering and research experience, including 6+ years in computer vision and AI, currently pursuing a PhD at Tel Aviv University.</p>
-      <p class="lede">Specializes in visual retrieval, foundation models, vision-language models, and diagnosing model failure modes. Combines original scientific research with end-to-end industrial development, delivering state-of-the-art results and translating research into real-world products.</p>
-      <p class="lede">First-author publications and accepted papers at AAAI and WACV, and first-named inventor on a pending patent.</p>
-      <h3 class="group-label">Selected research &amp; industry achievements</h3>
+      <p class="lede">AI Research Scientist with 12+ years of engineering and research experience, including 6+ years in computer vision and AI. Specializing in foundation models, visual retrieval, vision-language models, and model interpretability.</p>
+      <p class="lede">First-author research accepted at AAAI and WACV, with state-of-the-art results in web-scale instance retrieval. Experienced in leading original research from problem formulation and experimental validation to industrial product adoption. First-named inventor on a pending patent and PhD candidate at Tel Aviv University.</p>
+      <h3 class="group-label">Selected research &amp; industry impact</h3>
       <ul class="highlights">
-        <li><a href="#p-o2i"><b>State-of-the-art instance retrieval</b></a> (<a href="https://arxiv.org/abs/2610.11489">preprint</a>)<b>:</b> Achieved 42.0 mAP@1000 on ILIAS-100M without additional training or gallery re-indexing.</li>
-        <li><a href="#p-webscale"><b>Scalable evaluation:</b></a> Developed a web-scale retrieval evaluation methodology with a 95% reduction in indexing cost, achieving a mean absolute error of 0.005 mAP.</li>
-        <li><a href="#exp-startup"><b>Research-to-product innovation:</b></a> Conceived and developed a single-example object retrieval system for large-scale geospatial imagery, subsequently adopted as a core company product.</li>
-        <li><a href="#p-metricvqa"><b>Vision-language model interpretability:</b></a> Developed a counterfactual evaluation framework across 12 VLMs (3B to 397B parameters), revealing reliance on object identity and limited use of global scene geometry in monocular metric size estimation.</li>
+        <li><a href="#p-webscale"><b>Web-scale AI evaluation (AAAI 2027):</b></a> Developed a retrieval evaluation methodology reducing indexing costs by <b>95%</b> while maintaining a mean absolute error of <b>0.005 mAP</b> on a <b>100M-image</b> benchmark.</li>
+        <li><a href="#p-o2i"><b>State-of-the-art visual retrieval</b></a> (<a href="https://arxiv.org/abs/2610.11489">preprint</a>)<b>:</b> Achieved <b>42.0 mAP@1000</b> on ILIAS-100M without additional training or gallery re-indexing.</li>
+        <li><a href="#exp-startup"><b>Research-to-product innovation:</b></a> Conceived and developed a single-example object retrieval system for large-scale geospatial imagery, adopted as a <b>core company product</b>.</li>
+        <li><a href="#p-metricvqa"><b>Vision-language model interpretability:</b></a> Developed a counterfactual evaluation framework across <b>12 VLMs (3B to 397B parameters)</b>, revealing reliance on object identity and limited use of global scene geometry.</li>
       </ul>
     </section>
 
     <section aria-labelledby="experience">
       <h2 class="eyebrow" id="experience">Experience</h2>
       <ol class="timeline">
+        <li><span class="when">2024&ndash;Present</span><span class="what"><b>Doctoral Researcher, Computer Vision &amp; AI</b> · Tel Aviv University · advisor: Prof. Shai Avidan
+        <ul class="bullets">
+          <li>Research on representation learning, web-scale retrieval, foundation models, and VLM interpretability.</li>
+          <li>Developed scalable evaluation methods and counterfactual frameworks for diagnosing model failures.</li>
+          <li>First- and co-first-author papers, including AAAI 2027 and WACV 2026 and 2027.</li>
+        </ul></span></li>
         <li id="exp-startup"><span class="when">2022&ndash;Present</span><span class="what"><b>AI Researcher</b> · computer vision stealth startup
         <ul class="bullets">
-          <li>Originated and conducted independent computer vision research on single-example object retrieval in geospatial imagery, translating a novel research concept into a core company product.</li>
-          <li>Owned the research and prototype development lifecycle, from problem formulation to minimum viable product.</li>
+          <li>Initiated and led original computer vision research in single-example object retrieval for large-scale geospatial imagery, resulting in adoption as a core company product.</li>
+          <li>Owned the research lifecycle end to end, from problem formulation to minimum viable product.</li>
           <li>First-named inventor on a pending patent resulting from original industrial research.</li>
-          <li>Conducted applied research in object detection, segmentation, change detection, foundation models, and vision-language models for geospatial data.</li>
+          <li>Applied research on VLMs, foundation models, detection, segmentation and change detection.</li>
         </ul></span></li>
         <li><span class="when">2020&ndash;2022</span><span class="what"><b>Computer Vision Algorithm Developer</b> · aerospace industry<span>Maintained and optimized a dim-target detection algorithm, wrote simulations in MATLAB, and ran operational analyses to improve its performance.</span></span></li>
         <li><span class="when">2014&ndash;2020</span><span class="what"><b>Simulation Engineer</b> · aerospace industry<span>Numerical multi-body dynamics simulation, with data-driven model calibration using genetic optimization.</span></span></li>
@@ -235,18 +240,18 @@ footer { font-size: 13px; color: var(--ink-3); }
     <section aria-labelledby="expertise">
       <h2 class="eyebrow" id="expertise">Technical expertise</h2>
       <ol class="timeline">
-        <li><span class="when">Research</span><span class="what plain">Computer vision, foundation models, VLMs, model interpretability, representation learning, counterfactual evaluation</span></li>
+        <li><span class="when">Research</span><span class="what plain">Foundation models, VLMs, representation learning, interpretability, counterfactual evaluation</span></li>
         <li><span class="when">Applications</span><span class="what plain">Instance retrieval, object detection, segmentation, change detection, 3D reconstruction</span></li>
         <li><span class="when">Methods</span><span class="what plain">Large-scale evaluation, extreme value theory, optimization, PEFT/LoRA</span></li>
         <li><span class="when">Software</span><span class="what plain">Python, PyTorch, NumPy, Hugging Face, timm, FAISS, MATLAB</span></li>
-        <li><span class="when">Model families</span><span class="what plain">Vision transformers and CNNs (e.g., ViT, EVA-02, ConvNeXt); self-supervised encoders (e.g., DINOv2, DINOv3, MAE); vision-language encoders (e.g., CLIP, SigLIP 2); vision-language models (e.g., Qwen-VL, InternVL, Gemma 3); segmentation foundation models (e.g., SAM-2, SAM 3); open-vocabulary detectors (e.g., OWLv2)</span></li>
+        <li><span class="when">Model families</span><span class="what plain">Vision transformers and CNNs (e.g., ViT, ConvNeXt); self-supervised encoders (e.g., DINOv2/v3, MAE); vision-language encoders (e.g., CLIP, SigLIP 2); VLMs (e.g., Qwen-VL, InternVL, Gemma 3); segmentation foundation models (e.g., SAM-2, SAM 3); open-vocabulary detectors (e.g., OWLv2)</span></li>
       </ol>
     </section>
 
     <section aria-labelledby="education">
       <h2 class="eyebrow" id="education">Education</h2>
       <ol class="timeline">
-        <li><span class="when">2024&ndash;Present</span><span class="what"><b>PhD, Electrical Engineering</b> (expected 2028)<span>Tel Aviv University · research: AI and computer vision · advisor: Prof. Shai Avidan</span></span></li>
+        <li><span class="when">2024&ndash;Present</span><span class="what"><b>PhD, Electrical Engineering</b> (expected 2028)<span>Tel Aviv University</span></span></li>
         <li><span class="when">2020&ndash;2022</span><span class="what"><b>MSc, Aerospace Engineering</b><span>Technion &ndash; Israel Institute of Technology · advisor: Prof. Moti Karpel · thesis: data-driven aeroelastic flutter precursor</span></span></li>
         <li><span class="when">2008&ndash;2013</span><span class="what"><b>BSc, Aerospace Engineering</b><span>Technion &ndash; Israel Institute of Technology · Dean's List</span></span></li>
       </ol>

@@ -38,14 +38,14 @@
 
 % \entry{when}{title}{where}{description}
 \newcommand{\entry}[4]{%
-  \noindent\begin{tabularx}{\linewidth}{@{}p{0.95in}>{\RaggedRight\arraybackslash}X@{}}
+  \noindent\begin{tabularx}{\linewidth}{@{}p{0.85in}>{\RaggedRight\arraybackslash}X@{}}
   {\leavevmode\sffamily\small\color{ink2}#1} & \textbf{#2}\ifblank{#3}{}{\ \textperiodcentered\ #3}
   \ifblank{#4}{}{\par\small #4}
   \end{tabularx}\par\vspace{3pt}}
 
 % \pub{venue}{badge}{title}{authors}{summary}{links}
 \newcommand{\pub}[6]{%
-  \noindent\begin{tabularx}{\linewidth}{@{}p{0.95in}>{\RaggedRight\arraybackslash}X@{}}
+  \noindent\begin{tabularx}{\linewidth}{@{}p{0.85in}>{\RaggedRight\arraybackslash}X@{}}
   \raggedright{\sffamily\small\bfseries #1}\ifblank{#2}{}{\newline{\sffamily\footnotesize\color{ink3}#2}}
   & \textbf{#3}\newline{\small #4}\newline{\small #5}\ifblank{#6}{}{\newline{\footnotesize #6}}
   \end{tabularx}\par\vspace{2pt}}
@@ -72,38 +72,36 @@
 \href{https://www.semanticscholar.org/author/2148726410}{Semantic Scholar}}
 
 \section{Professional Summary}
-AI researcher with 12+ years of engineering and research experience, including 6+ years in computer vision and AI, currently pursuing a PhD at Tel Aviv University.
+AI Research Scientist with 12+ years of engineering and research experience, including 6+ years in computer vision and AI. Specializing in foundation models, visual retrieval, vision-language models, and model interpretability.
 
 \vspace{1pt}
-Specializes in visual retrieval, foundation models, vision-language models, and diagnosing model failure modes. Combines original scientific research with end-to-end industrial development, delivering state-of-the-art results and translating research into real-world products.
-
-\vspace{1pt}
-First-author publications and accepted papers at AAAI and WACV, and first-named inventor on a pending patent.
+First-author research accepted at AAAI and WACV, with state-of-the-art results in web-scale instance retrieval. Experienced in leading original research from problem formulation and experimental validation to industrial product adoption. First-named inventor on a pending patent and PhD candidate at Tel Aviv University.
 
 
-\section{Selected Research \& Industry Achievements}
+\section{Selected Research \& Industry Impact}
 \begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=1pt]
-\item \textbf{State-of-the-art instance retrieval} (\href{https://arxiv.org/abs/2610.11489}{preprint})\textbf{:} Achieved 42.0 mAP@1000 on ILIAS-100M without additional training or gallery re-indexing.
-\item \textbf{Scalable evaluation:} Developed a web-scale retrieval evaluation methodology with a 95\% reduction in indexing cost, achieving a mean absolute error of 0.005 mAP.
-\item \textbf{Research-to-product innovation:} Conceived and developed a single-example object retrieval system for large-scale geospatial imagery, subsequently adopted as a core company product.
-\item \textbf{Vision-language model interpretability:} Developed a counterfactual evaluation framework across 12 VLMs (3B to 397B parameters), revealing reliance on object identity and limited use of global scene geometry in monocular metric size estimation.
+\item \textbf{Web-scale AI evaluation (AAAI 2027):} Developed a retrieval evaluation methodology reducing indexing costs by \textbf{95\%} while maintaining a mean absolute error of \textbf{0.005 mAP} on a \textbf{100M-image} benchmark.
+\item \textbf{State-of-the-art visual retrieval} (\href{https://arxiv.org/abs/2610.11489}{preprint})\textbf{:} Achieved \textbf{42.0 mAP@1000} on ILIAS-100M without additional training or gallery re-indexing.
+\item \textbf{Research-to-product innovation:} Conceived and developed a single-example object retrieval system for large-scale geospatial imagery, adopted as a \textbf{core company product}.
+\item \textbf{Vision-language model interpretability:} Developed a counterfactual evaluation framework across \textbf{12 VLMs (3B to 397B parameters)}, revealing reliance on object identity and limited use of global scene geometry.
 \end{itemize}
 
 \section{Experience}
-\entry{2022--Present}{AI Researcher}{computer vision stealth startup}{\bul{Originated and conducted independent computer vision research on single-example object retrieval in geospatial imagery, translating a novel research concept into a core company product.}\bul{Owned the research and prototype development lifecycle, from problem formulation to minimum viable product.}\bul{First-named inventor on a pending patent resulting from original industrial research.}\bul{Conducted applied research in object detection, segmentation, change detection, foundation models, and vision-language models for geospatial data.}}
+\entry{2024--Present}{Doctoral Researcher, Computer Vision \& AI}{Tel Aviv University \textperiodcentered\ advisor: Prof.\ Shai Avidan}{\bul{Research on representation learning, web-scale retrieval, foundation models, and VLM interpretability.}\bul{Developed scalable evaluation methods and counterfactual frameworks for diagnosing model failures.}\bul{First- and co-first-author papers, including AAAI 2027 and WACV 2026 and 2027.}}
+\entry{2022--Present}{AI Researcher}{computer vision stealth startup}{\bul{Initiated and led original computer vision research in single-example object retrieval for large-scale geospatial imagery, resulting in adoption as a core company product.}\bul{Owned the research lifecycle end to end, from problem formulation to minimum viable product.}\bul{First-named inventor on a pending patent resulting from original industrial research.}\bul{Applied research on VLMs, foundation models, detection, segmentation and change detection.}}
 \entry{2020--2022}{Computer Vision Algorithm Developer}{aerospace industry}{Maintained and optimized a dim-target detection algorithm, wrote simulations in MATLAB, and ran operational analyses to improve its performance.}
 \entry{2014--2020}{Simulation Engineer}{aerospace industry}{Numerical multi-body dynamics simulation, with data-driven model calibration using genetic optimization.}
 
 \section{Technical Expertise}
-\skill{Research}{Computer vision, foundation models, VLMs, model interpretability, representation learning, counterfactual evaluation}
+\skill{Research}{Foundation models, VLMs, representation learning, interpretability, counterfactual evaluation}
 \skill{Applications}{Instance retrieval, object detection, segmentation, change detection, 3D reconstruction}
 \skill{Methods}{Large-scale evaluation, extreme value theory, optimization, PEFT/LoRA}
 \skill{Software}{Python, PyTorch, NumPy, Hugging Face, timm, FAISS, MATLAB}
-\skill{Model families}{Vision transformers and CNNs (e.g., ViT, EVA-02, ConvNeXt); self-supervised encoders (e.g., DINOv2, DINOv3, MAE); vision-language encoders (e.g., CLIP, SigLIP 2); vision-language models (e.g., Qwen-VL, InternVL, Gemma 3); segmentation foundation models (e.g., SAM-2, SAM 3); open-vocabulary detectors (e.g., OWLv2)}
+\skill{Model families}{Vision transformers and CNNs (e.g., ViT, ConvNeXt); self-supervised encoders (e.g., DINOv2/v3, MAE); vision-language encoders (e.g., CLIP, SigLIP 2); VLMs (e.g., Qwen-VL, InternVL, Gemma 3); segmentation foundation models (e.g., SAM-2, SAM 3); open-vocabulary detectors (e.g., OWLv2)}
 
 \clearpage
 \section{Education}
-\entry{2024--Present}{PhD, Electrical Engineering}{Tel Aviv University}{Research: AI and computer vision \textperiodcentered\ advisor: Prof.\ Shai Avidan \textperiodcentered\ expected 2028}
+\entry{2024--Present}{PhD, Electrical Engineering}{Tel Aviv University \textperiodcentered\ expected 2028}{}
 \entry{2020--2022}{MSc, Aerospace Engineering}{Technion -- Israel Institute of Technology}{Advisor: Prof.\ Moti Karpel \textperiodcentered\ thesis: data-driven aeroelastic flutter precursor}
 \entry{2008--2013}{BSc, Aerospace Engineering}{Technion -- Israel Institute of Technology}{Dean's List}
 
