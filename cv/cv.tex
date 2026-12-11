@@ -1,5 +1,5 @@
 \documentclass[10pt]{article}
-\usepackage[letterpaper,margin=0.7in,top=0.6in,bottom=0.7in]{geometry}
+\usepackage[letterpaper,margin=0.7in,top=0.6in,bottom=0.6in,footskip=0.3in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{charter}
@@ -12,11 +12,13 @@
 \usepackage{etoolbox}
 \usepackage{needspace}
 \usepackage{fancyhdr}
+\usepackage{ragged2e}
 \usepackage{lastpage}
 \usepackage[hidelinks]{hyperref}
 
 \definecolor{accent}{HTML}{0F6A73}
 \definecolor{ink3}{HTML}{6B7177}
+\definecolor{ink2}{HTML}{3F464D}
 \hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
 \setlength{\parindent}{0pt}
 \linespread{1.06}
@@ -32,24 +34,24 @@
 \fancyfoot[C]{\sffamily\footnotesize\color{ink3}Boaz Meivar \textperiodcentered\ page \thepage\ of \pageref{LastPage}}
 
 \titleformat{\section}{\sffamily\bfseries\normalsize\color{accent}}{}{0pt}{\MakeUppercase}[\vspace{-6pt}{\color{accent!35}\rule{\linewidth}{0.5pt}}]
-\titlespacing*{\section}{0pt}{10pt}{5pt}
+\titlespacing*{\section}{0pt}{8pt}{4pt}
 
 % \entry{when}{title}{where}{description}
 \newcommand{\entry}[4]{%
-  \noindent\begin{tabularx}{\linewidth}{@{}p{0.95in}X@{}}
-  {\leavevmode\sffamily\small\color{ink3}#1} & \textbf{#2}\ifblank{#3}{}{\ \textperiodcentered\ #3}
+  \noindent\begin{tabularx}{\linewidth}{@{}p{0.95in}>{\RaggedRight\arraybackslash}X@{}}
+  {\leavevmode\sffamily\small\color{ink2}#1} & \textbf{#2}\ifblank{#3}{}{\ \textperiodcentered\ #3}
   \ifblank{#4}{}{\par\small #4}
-  \end{tabularx}\par\vspace{5pt}}
+  \end{tabularx}\par\vspace{3pt}}
 
 % \pub{venue}{badge}{title}{authors}{summary}{links}
 \newcommand{\pub}[6]{%
-  \noindent\begin{tabularx}{\linewidth}{@{}p{0.95in}X@{}}
+  \noindent\begin{tabularx}{\linewidth}{@{}p{0.95in}>{\RaggedRight\arraybackslash}X@{}}
   \raggedright{\sffamily\small\bfseries #1}\ifblank{#2}{}{\newline{\sffamily\footnotesize\color{ink3}#2}}
   & \textbf{#3}\newline{\small #4}\newline{\small #5}\ifblank{#6}{}{\newline{\footnotesize #6}}
-  \end{tabularx}\par\vspace{4pt}}
+  \end{tabularx}\par\vspace{2pt}}
 % \skill{label}{items}
 \newcommand{\skill}[2]{%
-  \noindent\begin{tabularx}{\linewidth}{@{}p{1.1in}X@{}}
+  \noindent\begin{tabularx}{\linewidth}{@{}p{0.95in}>{\RaggedRight\arraybackslash}X@{}}
   {\leavevmode\sffamily\small\bfseries #1} & {\small #2}
   \end{tabularx}\par\vspace{1pt}}
 \newcommand{\group}[1]{\vspace{2pt}{\sffamily\small\bfseries #1}\par\vspace{4pt}}
@@ -57,11 +59,12 @@
 \newcommand{\me}{\textbf{Boaz Meivar}}
 
 \begin{document}
+\RaggedRight
 \thispagestyle{empty}
 
 {\sffamily\bfseries\huge Boaz Meivar}\par\vspace{4pt}
 {\sffamily\large\color{accent}AI Research Scientist \textbar\ Computer Vision \& Vision-Language Models}\par\vspace{2pt}
-{\small PhD Candidate, Tel Aviv University \textbar\ AI Researcher \textperiodcentered\ Tel Aviv, Israel}\par\vspace{3pt}
+{\small PhD Candidate, Tel Aviv University (expected 2028) \textperiodcentered\ Tel Aviv, Israel}\par\vspace{3pt}
 {\small\href{mailto:bmeivar@gmail.com}{bmeivar@gmail.com} \quad
 \href{https://bmeivar.github.io}{bmeivar.github.io} \quad
 \href{https://github.com/bmeivar}{github.com/bmeivar} \quad
@@ -69,31 +72,34 @@
 \href{https://www.semanticscholar.org/author/2148726410}{Semantic Scholar}}
 
 \section{Professional Summary}
-AI researcher and PhD candidate specializing in computer vision, large-scale visual retrieval, foundation models, and vision-language models. Combines academic research with extensive industrial engineering experience, delivering state-of-the-art research results and translating original research into real-world products.
+AI researcher with 12+ years of engineering and research experience, including 6+ years in computer vision and AI, currently pursuing a PhD at Tel Aviv University.
 
-\vspace{3pt}
-Research focuses on model failure modes, long-tail generalization, scalable evaluation, and counterfactual analysis. First-named inventor on a pending patent, with publications and accepted papers at AAAI, WACV, and peer-reviewed scientific journals.
+\vspace{1pt}
+Specializes in visual retrieval, foundation models, vision-language models, and diagnosing model failure modes. Combines original scientific research with end-to-end industrial development, delivering state-of-the-art results and translating research into real-world products.
+
+\vspace{1pt}
+First-author publications and accepted papers at AAAI and WACV, and first-named inventor on a pending patent.
 
 
 \section{Selected Research \& Industry Achievements}
-\begin{itemize}[leftmargin=1.2em,itemsep=1pt,topsep=2pt]
-\item \textbf{State-of-the-art instance retrieval:} Achieved 42.0 mAP@1000 on ILIAS-100M without additional training or gallery re-indexing.
-\item \textbf{Scalable evaluation:} Developed a web-scale retrieval evaluation methodology requiring 20$\times$ less indexing, achieving a mean absolute error of 0.005 mAP.
-\item \textbf{Research-to-product innovation:} Conceived and developed a single-example object retrieval system for large-scale geospatial imagery, subsequently adopted as a core company product. First-named inventor on a pending patent.
-\item \textbf{Vision-language model interpretability:} Developed a counterfactual evaluation framework to investigate evidence utilization across 12 VLMs ranging from 3B to 397B parameters.
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt,topsep=1pt]
+\item \textbf{State-of-the-art instance retrieval} (\href{https://arxiv.org/abs/2610.11489}{preprint})\textbf{:} Achieved 42.0 mAP@1000 on ILIAS-100M without additional training or gallery re-indexing.
+\item \textbf{Scalable evaluation:} Developed a web-scale retrieval evaluation methodology with a 95\% reduction in indexing cost, achieving a mean absolute error of 0.005 mAP.
+\item \textbf{Research-to-product innovation:} Conceived and developed a single-example object retrieval system for large-scale geospatial imagery, subsequently adopted as a core company product.
+\item \textbf{Vision-language model interpretability:} Developed a counterfactual evaluation framework across 12 VLMs (3B to 397B parameters), revealing reliance on object identity and limited use of global scene geometry in monocular metric size estimation.
 \end{itemize}
-
-\section{Technical Expertise}
-\skill{Research}{Computer vision, deep learning, foundation models, vision-language models, model interpretability, counterfactual evaluation}
-\skill{Computer vision}{Instance retrieval, object detection, segmentation, change detection, 3D reconstruction}
-\skill{Methods}{Large-scale evaluation, representation learning, extreme value theory, genetic optimization}
-\skill{Software}{Python, PyTorch, NumPy, Hugging Face, timm, PEFT/LoRA, FAISS, MATLAB}
-\skill{Model families}{Vision transformers and CNNs (e.g., ViT, EVA-02, ConvNeXt); self-supervised encoders (e.g., DINOv2, DINOv3, MAE); vision-language encoders (e.g., CLIP, SigLIP 2); vision-language models (e.g., Qwen-VL, InternVL, Gemma 3); segmentation foundation models (e.g., SAM-2, SAM 3); open-vocabulary detectors (e.g., OWLv2)}
 
 \section{Experience}
 \entry{2022--Present}{AI Researcher}{computer vision stealth startup}{\bul{Originated and conducted independent computer vision research on single-example object retrieval in geospatial imagery, translating a novel research concept into a core company product.}\bul{Owned the research and prototype development lifecycle, from problem formulation to minimum viable product.}\bul{First-named inventor on a pending patent resulting from original industrial research.}\bul{Conducted applied research in object detection, segmentation, change detection, foundation models, and vision-language models for geospatial data.}}
 \entry{2020--2022}{Computer Vision Algorithm Developer}{aerospace industry}{Maintained and optimized a dim-target detection algorithm, wrote simulations in MATLAB, and ran operational analyses to improve its performance.}
 \entry{2014--2020}{Simulation Engineer}{aerospace industry}{Numerical multi-body dynamics simulation, with data-driven model calibration using genetic optimization.}
+
+\section{Technical Expertise}
+\skill{Research}{Computer vision, foundation models, VLMs, model interpretability, representation learning, counterfactual evaluation}
+\skill{Applications}{Instance retrieval, object detection, segmentation, change detection, 3D reconstruction}
+\skill{Methods}{Large-scale evaluation, extreme value theory, optimization, PEFT/LoRA}
+\skill{Software}{Python, PyTorch, NumPy, Hugging Face, timm, FAISS, MATLAB}
+\skill{Model families}{Vision transformers and CNNs (e.g., ViT, EVA-02, ConvNeXt); self-supervised encoders (e.g., DINOv2, DINOv3, MAE); vision-language encoders (e.g., CLIP, SigLIP 2); vision-language models (e.g., Qwen-VL, InternVL, Gemma 3); segmentation foundation models (e.g., SAM-2, SAM 3); open-vocabulary detectors (e.g., OWLv2)}
 
 \clearpage
 \section{Education}
@@ -102,11 +108,10 @@ Research focuses on model failure modes, long-tail generalization, scalable eval
 \entry{2008--2013}{BSc, Aerospace Engineering}{Technion -- Israel Institute of Technology}{Dean's List}
 
 \section{Publications}
-{\small\color{ink3}* equal contribution}\par\vspace{4pt}
-\group{Computer vision and artificial intelligence}
+\vspace{2pt}{\sffamily\small\bfseries Computer vision and artificial intelligence}\hfill{\small\color{ink3}* equal contribution}\par\vspace{4pt}
 \pub{AAAI 2027}{accepted}{Faithful Web-Scale Instance Retrieval Evaluation without Web-Scale Indexing}
 {\me, Shai Avidan}
-{Predicts 100M-scale mAP from a 5\% sample (mean absolute error 0.005) with 20$\times$ less indexing.}
+{Predicts 100M-scale mAP from a 5\% sample (MAE 0.005), cutting indexing cost by 95\%.}
 {\href{https://arxiv.org/abs/2610.17986}{arXiv:2610.17986}}
 \pub{WACV 2027}{accepted}{Object-Only Is Not Context-Free: A Counterfactual Diagnostic for Context Removal in Object Retrieval}
 {\me, Shai Avidan}
